@@ -2066,31 +2066,18 @@
     "io": "IEC C14 AC güç girişi ve harici aydınlatma kablosu",
     "notlar": "Arka etiket No. 081191; gövde sağlam, model plakası yok"
   },
-  {
+{
     "id": "VLSI-160",
     "master_no": 135,
-    "unit": "1/2",
+    "unit": "",
     "konum": "Faraday Kafesi",
     "ust_kategori": "Monitör & Görüntüleme",
     "kategori": "Monitör (LED)",
     "model": "Samsung SyncMaster S22B150N",
-    "gorev": "Test düzeneği ve laboratuvar bilgisayarı görüntüleme birimleri",
+    "gorev": "Test düzeneği ve laboratuvar bilgisayarı görüntüleme birimi",
     "ozellikler": "21.5\" TN LED (16:9), 1920×1080 Full HD @ 60 Hz, 5 ms; harici 14 V DC besleme",
     "io": "VGA (RGB IN), 14 V DC giriş",
-    "notlar": "2 adet onaylandı; çerçeve ve stantları sağlam"
-  },
-  {
-    "id": "VLSI-161",
-    "master_no": 135,
-    "unit": "2/2",
-    "konum": "Faraday Kafesi",
-    "ust_kategori": "Monitör & Görüntüleme",
-    "kategori": "Monitör (LED)",
-    "model": "Samsung SyncMaster S22B150N",
-    "gorev": "Test düzeneği ve laboratuvar bilgisayarı görüntüleme birimleri",
-    "ozellikler": "21.5\" TN LED (16:9), 1920×1080 Full HD @ 60 Hz, 5 ms; harici 14 V DC besleme",
-    "io": "VGA (RGB IN), 14 V DC giriş",
-    "notlar": "2 adet onaylandı; çerçeve ve stantları sağlam"
+    "notlar": "1 adet onaylandı; çerçeve ve standı sağlam"
   },
   {
     "id": "VLSI-162",
